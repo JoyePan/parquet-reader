@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src-tauri/icons/icon.png" alt="PQ Reader Logo" width="128" />
+</p>
+
 # PQ Reader
 
 **English** | [简体中文](README.md)
