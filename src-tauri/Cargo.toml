@@ -1,0 +1,31 @@
+[package]
+name = "parquet-reader"
+version = "0.1.0"
+description = "PQ Reader desktop Parquet viewer and editor"
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "parquet_reader_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+arrow = { version = "54", default-features = false, features = ["ipc"] }
+parquet = { version = "54", default-features = false, features = ["arrow", "snap", "zstd", "brotli", "flate2", "lz4"] }
+serde = { version = "1", features = ["derive"] }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+tauri-plugin-store = "2"
+tempfile = "3.27"
+walkdir = "2"
+window-vibrancy = "0.6"
+rust_xlsxwriter = { version = "0.107.0", features = ["constant_memory"] }
+
+[profile.release]
+strip = true

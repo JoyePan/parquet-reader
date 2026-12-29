@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="pq-app-title">
+  <title id="pq-app-title">Parquet Reader application icon</title>
+  <defs>
+    <linearGradient id="pq-app-badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+    <linearGradient id="pq-app-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="pq-app-card-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="pq-app-card-clip">
+      <rect x="76" y="22" width="164" height="212" rx="22"/>
+    </clipPath>
+    <filter id="pq-app-cast-only" x="-30%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="pq-app-card-drop" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#042F2E" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <!-- Back card -->
+  <g filter="url(#pq-app-card-drop)">
+    <g clip-path="url(#pq-app-card-clip)">
+      
+      <rect x="76" y="22" width="55" height="212" fill="#5EEAD4"/>
+      <rect x="131" y="22" width="54" height="212" fill="#2DD4BF"/>
+      <rect x="185" y="22" width="55" height="212" fill="#0D9488"/>
+      <!-- Subtle top header wash spanning all 3 columns -->
+      <rect x="76" y="22" width="164" height="44" fill="#FFFFFF" opacity="0.16"/>
+      <rect x="76" y="22" width="164" height="2" fill="#FFFFFF" opacity="0.38"/>
+      <!-- Full-height crisp column seams -->
+      <rect x="130.25" y="22" width="1.5" height="212" fill="#0A4F4A" opacity="0.18"/>
+      <rect x="184.25" y="22" width="1.5" height="212" fill="#0A4F4A" opacity="0.18"/>
+      <!-- Header pills centered vertically inside header band (y=44) -->
+      <rect x="195.5" y="40" width="34" height="8" rx="4" fill="#FFFFFF" opacity="0.78"/>
+      <!-- Cell data bars in exposed right column, synced to MD Reader horizontal rhythm -->
+      <rect x="195.5" y="114" width="34" height="9" rx="4.5" fill="#FFFFFF" opacity="0.9"/>
+      <rect x="195.5" y="133" width="34" height="9" rx="4.5" fill="#FFFFFF" opacity="0.9"/>
+      <rect x="195.5" y="184.5" width="34" height="9" rx="4.5" fill="#FFFFFF" opacity="0.80"/>
+      <rect x="195.5" y="203.5" width="34" height="9" rx="4.5" fill="#FFFFFF" opacity="0.62"/>
+            
+      <!-- Soft cast shadow from the front badge, clipped inside card -->
+      <rect x="20" y="64" width="144" height="144" rx="24" fill="#042F2E" opacity="0.36" filter="url(#pq-app-cast-only)"/>
+      <rect x="18" y="60" width="142" height="142" rx="22" fill="#042F2E" opacity="0.14" filter="url(#pq-app-cast-only)"/>
+    </g>
+    <rect x="76.75" y="22.75" width="162.5" height="210.5" rx="21.25" fill="none" stroke="url(#pq-app-card-rim)" stroke-width="1.5"/>
+    <rect x="76.5" y="22.5" width="163" height="211" rx="21.5" fill="none" stroke="#0F766E" stroke-opacity="0.24" stroke-width="1"/>
+  </g>
+
+  <!-- Front product badge -->
+  <rect x="16" y="58" width="140" height="140" rx="22" fill="url(#pq-app-badge)"/>
+  <rect x="16.75" y="58.75" width="138.5" height="138.5" rx="21.25" fill="none" stroke="url(#pq-app-rim)" stroke-width="1.5"/>
+  <rect x="16.5" y="58.5" width="139" height="139" rx="21.5" fill="none" stroke="#0A3F3C" stroke-opacity="0.42" stroke-width="1"/>
+
+  <!-- Monogram letter -->
+  <g fill="#FFFFFF" fill-rule="evenodd">
+    <path transform="translate(61.48 92.00) scale(0.7200)" d="M0 0 H40.5 C63.5 0 77 13.5 77 34.5 C77 55.5 63.5 69 40.5 69 H20.5 V100 H0 Z M20.5 18 V51 H38.5 C50 51 56.5 45 56.5 34.5 C56.5 24 50 18 38.5 18 Z"/>
+  </g>
+</svg>
