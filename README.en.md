@@ -15,6 +15,12 @@ Browse `.parquet` / `.parq` files, create new tables, edit validated cells with 
 
 ---
 
+## Screenshots
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![PQ Reader Light Mode](screenshots/light.png) | ![PQ Reader Dark Mode](screenshots/dark.png) |
+
 ## Highlights
 
 ### Family UI & Navigation
