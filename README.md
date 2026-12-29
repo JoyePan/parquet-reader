@@ -9,9 +9,16 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)]()
 
-轻量、安全的桌面 Parquet 阅读与编辑器，基于 **Tauri 2 + Vue 3 + Rust（Apache Arrow）** 构建。与 **MD Reader** 共享同一套界面外壳、家族化图标与精简扁平工具栏设计语言。
+轻量、安全的桌面 Parquet 阅读与编辑器，基于 **Tauri 2 + Vue 3 + Rust（Apache Arrow）** 构建。与 **[MD Reader](https://github.com/JoyePan/md-reader)** 共享同一套界面外壳、家族化图标与精简扁平工具栏设计语言。
 
 支持浏览 `.parquet` / `.parq` 文件、新建空表、单元格校验编辑、撤销/重做、复制/粘贴、新增/删除行、全表批量查找替换以及导出 CSV / Excel（`.xlsx`）。
+
+<p>
+  <a href="https://github.com/JoyePan/parquet-reader/releases/download/v0.1.0/PQ.Reader.0.1.0.x64.portable.exe"><b>⬇ Windows 便携版</b></a> ·
+  <a href="https://github.com/JoyePan/parquet-reader/releases/download/v0.1.0/PQ.Reader.0.1.0.x64.setup.exe">Windows 安装版</a> ·
+  <a href="https://github.com/JoyePan/parquet-reader/releases/download/v0.1.0/PQ.Reader.0.1.0.x64.msi">Windows (.msi)</a> ·
+  <a href="https://github.com/JoyePan/parquet-reader/releases/latest">全部下载 →</a>
+</p>
 
 ---
 
